@@ -19,8 +19,6 @@ node_modules/
 dist/
 
 # Local env files
-.env
-.env.*
 
 # Log files
 npm-debug.log*
@@ -28,7 +26,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # IDE/editor files
-.vscode/
 .idea/
 .DS_Store
 *.swp
@@ -41,7 +38,6 @@ Thumbs.db
 dev-notes/
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -52,3 +48,4 @@ dev-notes/
 *.sw?
 
 /docs/
+config.bat

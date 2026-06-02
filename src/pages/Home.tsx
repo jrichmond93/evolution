@@ -313,6 +313,38 @@ Explore the evidence for Intelligent Design and theistic science. Discover how f
         </div>
       </div>
 
+      <div className="row w-100 justify-content-center mt-2" style={{ maxWidth: 900 }}>
+        <div className="col-12">
+          <Card className="shadow border-0 mb-4">
+            <Card.Body>
+              <div className="row g-3 align-items-center">
+                <div className="col-12 col-md-4 text-center">
+                  <img
+                    src="/images/ms/wheel-thumb.jpg"
+                    alt="Wheel in nature illustration"
+                    className="img-fluid rounded border"
+                    style={{ maxHeight: 180, objectFit: "cover" }}
+                  />
+                </div>
+                <div className="col-12 col-md-8">
+                  <h2 className="h4 fw-bold mb-2" style={{ color: "#0f766e" }}>Why Are There No Wheels in Nature?</h2>
+                  <p className="mb-3 text-secondary">
+                    Explore rotating locomotion in living systems and discover why evolution produced rolling behaviors and molecular motors, but not true axle-and-wheel animals.
+                  </p>
+                  <Button
+                    variant="outline-success"
+                    className="rounded-pill px-4 fw-semibold"
+                    onClick={() => navigate("/rotating-locomotion")}
+                  >
+                    Read the Wheels in Nature Article
+                  </Button>
+                </div>
+              </div>
+            </Card.Body>
+          </Card>
+        </div>
+      </div>
+
       <RecommendationWidget />
 
       </main>
